@@ -1,0 +1,21 @@
+
+f=158775000,d=Glades Co Fire/Rescue Dispatch
+f=159420000,d=Glades Co EMS Dispatch
+f=159210000,d=Glades Co Jail
+f=151175000,d=Glades Co Emerg Mgmt
+f=155745000,d=Glades Co Emerg Mgmt 2
+f=154010000,d=Martin Co Fire/Rescue Paging
+f=462975000,d=Martin Co EMS Alerting
+f=154400000,d=Seminole Tribe Fire
+f=155655000,d=Seminole Tribe PD
+f=154280000,d=FL Fire Mutual Aid White
+f=154950000,d=FL LE Emergency VHF
+f=155370000,d=FL LE Intercity/Mutual Aid
+f=460275000,d=FL LE Emergency UHF
+f=463175000,d=FL EMS MED-8
+f=154355000,d=PBC Fire-Rescue Dispatch
+f=154190000,d=PBC Fire South/West TAC
+f=154815000,d=PBSO West Dispatch F4
+f=154145000,d=PBC Fireground
+f=121500000,d=Aviation Guard
+f=243000000,d=Mil Guard
